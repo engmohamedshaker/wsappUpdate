@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جدولة واتساب</string>
+    <string name="accessibility_desc">تسمح هذه الخدمة للتطبيق بفتح واتساب واختيار الجروب أو الشخص والضغط على زر الإرسال تلقائياً في المواعيد التي تحددها. لا يتم جمع أي بيانات أو إرسالها خارج الجهاز.</string>
+</resources>

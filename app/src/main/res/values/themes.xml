@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WaScheduler" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#128C7E</item>
+        <item name="colorPrimaryVariant">#075E54</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#25D366</item>
+        <item name="colorOnSecondary">#000000</item>
+    </style>
+</resources>
